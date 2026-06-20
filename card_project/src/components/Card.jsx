@@ -3,7 +3,7 @@ import {Bookmark} from 'lucide-react'
 
 const Card = () => {
   return (
-  <div className='parent'>
+  <div className=''>
       <div className="card">
           <div>
             <div className="top">
